@@ -214,9 +214,6 @@ Sau khi bổ sung các luật:
 - Áp dụng hoặc tải lại bộ luật theo giao diện quản trị.
 - Kiểm tra trạng thái hoạt động của Suricata trên giao diện LAN.
 
-**Ảnh minh chứng:**
-
-![Trạng thái cấu hình và kích hoạt Suricata](images/06-suricata-rule-status.png)
 
 ## 6. Kiểm thử hoạt động của hệ thống
 
