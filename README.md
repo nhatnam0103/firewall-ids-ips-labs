@@ -53,13 +53,11 @@ firewall-ids-ips-labs/
 │
 ├── pfsense-security-gateway/
 │   ├── README.md
-│   ├── screenshots/
-│   └── configs/
+│   ├── images/
 │
 └── suricata-custom-rules/
     ├── README.md
-    ├── screenshots/
-    └── configs/
+    ├── images/
 ```
 
 ## 7. Kết quả thực hiện
